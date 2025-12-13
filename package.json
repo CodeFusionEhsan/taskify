@@ -22,7 +22,7 @@
     "mongodb": "^6.17.0",
     "mongoose": "^8.15.2",
     "next": "15.5.9",
-    "react": "^19.0.0",
+    "react": "^19.2.3",
     "react-dnd": "^16.0.1",
     "react-dnd-html5-backend": "^16.0.1",
     "react-dom": "^19.0.0",
