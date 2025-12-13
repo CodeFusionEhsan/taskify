@@ -20,7 +20,7 @@
     "framer-motion": "^12.23.26",
     "lucide-react": "^0.561.0",
     "mongodb": "^7.0.0",
-    "mongoose": "^8.15.2",
+    "mongoose": "^9.0.1",
     "next": "15.5.9",
     "react": "^19.2.3",
     "react-dnd": "^16.0.1",
